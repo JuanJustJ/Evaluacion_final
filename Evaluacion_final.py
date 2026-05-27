@@ -1,21 +1,20 @@
-# Sesiones de cliente por matriz
+# sesiones de clientes
 
-sesiones = 
-    ["C001", 250, 12],
-    ["C002", 45, 2],
-    ["C003", 120, 5],
-    ["C004", 300, 15],
-    ["C005", 80, 1]
+sesiones = [["C001", 250, 12], ["C002", 45, 2], ["C003", 120, 5], ["C004", 300, 15], ["C005", 80, 1]]
+
+# funcion para clasificar el compromiso
 
 def clasificar_compromisoweb(duracion, clics):
 
-    # Clasificaciones segun el tiempo y los clics
     if duracion > 180 and clics > 8:
         return "Alto"
+
     elif duracion < 60 or clics < 3:
         return "Bajo"
+
     else:
         return "Medio"
+
 
 print("INFORME DE COMPROMISO")
 
@@ -26,4 +25,5 @@ for sesion in sesiones:
     clics = sesion[2]
 
     clasificacion = clasificar_compromisoweb(duracion, clics)
-    print("Cliente:", id_cliente, "Duración:", duracion, "seg","Clics:", clics, "Clasificación:", clasificacion)
+
+    print("Cliente:", id_cliente, "Duracion:", duracion, "Clics:", clics, "Clasificacion:", clasificacion)
