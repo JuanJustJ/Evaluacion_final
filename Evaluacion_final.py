@@ -25,11 +25,5 @@ for sesion in sesiones:
     duracion = sesion[1]
     clics = sesion[2]
 
-    # Llamar la función
-    clasificacion = clasificar_compromiso(duracion, clics)
-
-    # Mostrar resultados
-    print("Cliente:", id_cliente,
-          "| Duración:", duracion, "seg",
-          "| Clics:", clics,
-          "| Clasificación:", clasificacion)
+    clasificacion = clasificar_compromisoweb(duracion, clics)
+    print("Cliente:", id_cliente, "Duración:", duracion, "seg","Clics:", clics, "Clasificación:", clasificacion)
